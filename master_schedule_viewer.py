@@ -131,7 +131,7 @@ st.markdown("Official 31-Year Rotation — Verified Source of Truth")
 data = load_schedule_data()
 
 if data is None:
-    st.error("Error: `MasterScheduleV2.json` not found. Please upload it to the same directory as this app.")
+    st.error("Error: `msv2.json` not found. Please upload it to the same directory as this app.")
     st.stop()
 
 # Sidebar Controls
